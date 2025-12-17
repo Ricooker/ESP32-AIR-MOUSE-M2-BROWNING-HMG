@@ -25,7 +25,7 @@ Tombol Kuning Kiri : (Zoom Mouse Kanan)
 Tombol Kuning Kanan : Menguabh perspective di mode pesawat (V)
 
 Hal ini karena menggunakan library Combo Mouse dan Keyboard maka bisa disesuaikan dengan banyak game favoritmu, rekomendasinya sih ke kayak tower defense gitu.
-Dan disini hanya wiringnya saja, untuk desain senjata mesinnya silahkan kembangkan sendiri atau diubah ke jenis senjata lain yang menjadi favotit anda.
+Dan disini hanya wiringnya saja, untuk desain senjata mesinnya silahkan kembangkan sendiri atau diubah ke jenis senjata lain yang menjadi favotit anda. Selamat Bermain :)
 
 perkabelan
 https://wokwi.com/projects/450397914695154689
@@ -59,7 +59,7 @@ Green Button : Aim (Left Shift)
 Left Yellow Button : Zoom (Right Mouse)
 Right Yellow Button : Change Perspective in airplane mode (V)
 
-because of using bluettoh combo you could adjust the button setting following your favorite game. well i recomend for the game like tower defense, where we only stationer in one place because its only has 4 button. and this repository only include the wiring, while the design are up to you, maybe want to make another version? its up to you.
+because of using bluettoh combo you could adjust the button setting following your favorite game. well i recomend for the game like tower defense, where we only stationer in one place because its only has 4 button. and this repository only include the wiring, while the design are up to you, maybe want to make another version? its up to you. Happy Gaming :)
 
 The wiring
 https://wokwi.com/projects/450397914695154689
